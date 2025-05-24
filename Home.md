@@ -154,4 +154,18 @@
 **3.8 Лицензионные соглашения**
 > Приложение может быть использовано в учебных или коммерческих целях с указанием авторства.
 
+## Диаграмма вариантов использования
+![photo_2025-05-24_11-42-24](https://github.com/user-attachments/assets/e005576c-4ffe-4bb0-a674-2a9b3bae99cd)
+
+## Диаграмма классов
+![диаграмма классов катя drawio (1)](https://github.com/user-attachments/assets/8313e45b-7543-4935-a462-adba84a98cc8)
+
+## Диаграмма компонентов
+![image](https://github.com/user-attachments/assets/7459fb07-cfc4-4fd7-8a89-d02b8574cb5c)
+
+## Диаграмма последоватольности
+![image](https://github.com/user-attachments/assets/99f2f039-18bf-465a-a830-f7b1e97ff875)
+
+
+
 
