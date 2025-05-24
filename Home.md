@@ -163,7 +163,7 @@
 ## Диаграмма компонентов
 ![image](https://github.com/user-attachments/assets/7459fb07-cfc4-4fd7-8a89-d02b8574cb5c)
 
-## Диаграмма последоватольности
+## Диаграмма последовательности
 ![image](https://github.com/user-attachments/assets/99f2f039-18bf-465a-a830-f7b1e97ff875)
 
 
