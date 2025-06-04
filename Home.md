@@ -166,6 +166,8 @@
 ## Диаграмма последовательности
 ![image](https://github.com/user-attachments/assets/99f2f039-18bf-465a-a830-f7b1e97ff875)
 
+## Модульное тестирование
 
+[Модульное тестирование](https://github.com/user-attachments/files/20588228/default.docx)
 
 
