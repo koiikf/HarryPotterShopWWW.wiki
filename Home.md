@@ -166,6 +166,44 @@
 ## Диаграмма последовательности
 ![image](https://github.com/user-attachments/assets/99f2f039-18bf-465a-a830-f7b1e97ff875)
 
+## Приложение
+
+### Окно авторизации
+
+![image](https://github.com/user-attachments/assets/5331d6fd-eb51-427d-bb3b-e418986de55e)
+
+### Окно регистрации
+
+![image](https://github.com/user-attachments/assets/0204176d-2778-4115-ae6c-b13275b430ec)
+
+### Главное окно
+
+![image](https://github.com/user-attachments/assets/5f4c07a2-3114-456c-b783-24c471250da0)
+
+### Окно избранных товаров
+
+![image](https://github.com/user-attachments/assets/3461f9b7-6ab6-4498-a22a-cf42e07cf81b)
+
+### Окно оформления заказа
+
+![image](https://github.com/user-attachments/assets/46712e53-f62b-4166-ac05-e947a1bcaa08)
+
+### Окно обновления товара
+
+![image](https://github.com/user-attachments/assets/8ce5dcf1-3d96-4971-ad27-e1eea04c28ff)
+
+### Окно удаления товара
+
+![image](https://github.com/user-attachments/assets/4c2710a2-ff17-4145-8641-be2a5ea5d46c)
+
+### Окно добавления товара
+
+![image](https://github.com/user-attachments/assets/a69cdf9b-4329-4d3a-9ac6-543cb4128dd0)
+
+### Окно просмотра информации о товаре
+
+![image](https://github.com/user-attachments/assets/13c545e2-0ef7-4701-ae95-1900f90be696)
+
 ## Модульное тестирование
 
 |ID|Тест-кейс|Входные данные|Последовательность действий|Ожидаемый результат|Полученный результат|
